@@ -582,7 +582,7 @@ It is useful to periodically run stretch_system_check.py. This will check that t
 
 ## Regulatory Compliance
 
-Stretch is not certified for use as a consumer device in the U.S.
+Stretch is not certified for use as a consumer device in the U.S., EU, or elsewhere.
 
 Unless stated otherwise, Stretch is not subjected to compliance testing nor certified to meet any requirements, such as requirements for EMI, EMC, or ESD.
 
